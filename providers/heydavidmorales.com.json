@@ -1,0 +1,22 @@
+{
+  "domain": "heydavidmorales.com",
+  "name": "HeyDavidMorales: ShyftOff remote work (third-party listing)",
+  "manifest_url": "https://heydavidmorales.com/.well-known/ojcp.json",
+  "trust_tier": "unverified",
+  "manifest_signed": false,
+  "industries": [
+    "customer service",
+    "contact center",
+    "remote work"
+  ],
+  "has_agent_apply": false,
+  "attestations": [],
+  "added_at": "2026-12-03",
+  "tier_history": [
+    {
+      "tier": "unverified",
+      "date": "2026-12-03",
+      "note": "Initial listing. Anonymous read-only provider of one third-party listing: remote, US-only 1099 customer service work with ShyftOff (search_jobs, get_job_detail, get_employer_context, begin_application as an apply-link redirect). The person applies on the employer's sign-up page; agents can't submit. Upfront costs and referral relationship are disclosed in the listing. Rate limit declared in the manifest."
+    }
+  ]
+}
