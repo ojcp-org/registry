@@ -1,0 +1,17 @@
+{
+  "domain": "hiring.signalbeam.dev",
+  "name": "SignalBeam Hiring Signals",
+  "manifest_url": "https://hiring.signalbeam.dev/.well-known/ojcp.json",
+  "trust_tier": "unverified",
+  "manifest_signed": false,
+  "has_agent_apply": false,
+  "attestations": [],
+  "added_at": "2026-12-15",
+  "tier_history": [
+    {
+      "tier": "unverified",
+      "date": "2026-12-15",
+      "note": "Initial listing for read-only job search."
+    }
+  ]
+}
